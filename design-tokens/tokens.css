@@ -1,0 +1,286 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --am-brand-50: #edf9f3;
+  --am-brand-100: #d8f2e5;
+  --am-brand-200: #b1e5cb;
+  --am-brand-300: #86d7af;
+  --am-brand-400: #5fca95;
+  --am-brand-500: #3dbe7e;
+  --am-brand-600: #2fa06a;
+  --am-brand-700: #257f54;
+  --am-brand-800: #1a5239;
+  --am-brand-900: #0e2a1e;
+  --am-neutral-100: #ffffff;
+  --am-neutral-200: #f8fafb;
+  --am-neutral-300: #f3f4f7;
+  --am-neutral-400: #e8e9ef;
+  --am-neutral-500: #bcbcbc;
+  --am-neutral-600: #a2a6b4;
+  --am-neutral-700: #838899;
+  --am-neutral-800: #73788b;
+  --am-neutral-900: #252935;
+  --am-neutral-1000: #1d202a;
+  --am-volcano-100: #fff2e8;
+  --am-volcano-200: #ffd8bf;
+  --am-volcano-300: #ffbb96;
+  --am-volcano-400: #ff9c6e;
+  --am-volcano-500: #ff7a45;
+  --am-volcano-600: #fa541c;
+  --am-volcano-700: #d4380d;
+  --am-volcano-800: #ad2102;
+  --am-volcano-900: #871400;
+  --am-volcano-1000: #610b00;
+  --am-volcano-red-100: #fff1f0;
+  --am-volcano-red-200: #ffccc7;
+  --am-volcano-red-300: #ffa39e;
+  --am-volcano-red-400: #ff7875;
+  --am-volcano-red-500: #ff4d4f;
+  --am-volcano-red-600: #f5222d;
+  --am-volcano-red-700: #cf1322;
+  --am-volcano-red-800: #a8071a;
+  --am-volcano-red-900: #820014;
+  --am-volcano-red-1000: #5c0011;
+  --am-yellow-100: #fffbe6;
+  --am-yellow-200: #fff1b8;
+  --am-yellow-300: #ffe58f;
+  --am-yellow-400: #ffd666;
+  --am-yellow-500: #ffc53d;
+  --am-yellow-600: #faad14;
+  --am-yellow-700: #d48806;
+  --am-yellow-800: #ad6800;
+  --am-yellow-900: #874d00;
+  --am-yellow-1000: #613400;
+  --am-green-100: #f6ffed;
+  --am-green-200: #d9f7be;
+  --am-green-300: #b7eb8f;
+  --am-green-400: #95de64;
+  --am-green-500: #73d13d;
+  --am-green-600: #52c41a;
+  --am-green-700: #389e0d;
+  --am-green-800: #237804;
+  --am-green-900: #135200;
+  --am-green-1000: #092b00;
+  --am-daybreak-blue-100: #e6f7ff;
+  --am-daybreak-blue-200: #bae7ff;
+  --am-daybreak-blue-300: #91d5ff;
+  --am-daybreak-blue-400: #69c0ff;
+  --am-daybreak-blue-500: #40a9ff;
+  --am-daybreak-blue-600: #1890ff;
+  --am-daybreak-blue-700: #096dd9;
+  --am-daybreak-blue-800: #0050b3;
+  --am-daybreak-blue-900: #003a8c;
+  --am-daybreak-blue-1000: #002766;
+  --am-blue-100: #f0f5ff;
+  --am-blue-200: #d6e4ff;
+  --am-blue-300: #adc6ff;
+  --am-blue-400: #85a5ff;
+  --am-blue-500: #597ef7;
+  --am-blue-600: #2f54eb;
+  --am-blue-700: #1d39c4;
+  --am-blue-800: #10239e;
+  --am-blue-900: #061178;
+  --am-blue-1000: #030852;
+
+  /* dimension */
+  --am-root-0: 0px;
+  --am-root-1: 1px;
+  --am-root-2: 2px;
+  --am-root-3: 3px;
+  --am-root-4: 4px;
+  --am-root-5: 5px;
+  --am-root-6: 6px;
+  --am-root-8: 8px;
+  --am-root-10: 10px;
+  --am-root-12: 12px;
+  --am-root-14: 14px;
+  --am-root-16: 16px;
+  --am-root-18: 18px;
+  --am-root-20: 20px;
+  --am-root-22: 22px;
+  --am-root-24: 24px;
+  --am-root-26: 26px;
+  --am-root-28: 28px;
+  --am-root-32: 32px;
+  --am-root-36: 36px;
+  --am-root-40: 40px;
+  --am-root-44: 44px;
+  --am-root-48: 48px;
+  --am-root-56: 56px;
+  --am-root-60: 60px;
+  --am-root-64: 64px;
+  --am-root-72: 72px;
+  --am-root-80: 80px;
+  --am-root-96: 96px;
+  --am-gap-margin-2: var(--am-root-2);
+  --am-gap-margin-4: var(--am-root-4);
+  --am-gap-margin-6: var(--am-root-6);
+  --am-gap-margin-8: var(--am-root-8);
+  --am-gap-margin-10: var(--am-root-10);
+  --am-gap-margin-12: var(--am-root-12);
+  --am-gap-margin-14: var(--am-root-14);
+  --am-gap-margin-16: var(--am-root-16);
+  --am-gap-margin-20: var(--am-root-20);
+  --am-gap-margin-24: var(--am-root-24);
+  --am-gap-margin-32: var(--am-root-32);
+  --am-gap-margin-40: var(--am-root-40);
+  --am-gap-margin-48: var(--am-root-48);
+  --am-gap-margin-64: var(--am-root-64);
+  --am-corner-radius-4: var(--am-root-4);
+  --am-corner-radius-8: var(--am-root-8);
+  --am-corner-radius-12: var(--am-root-12);
+  --am-corner-radius-16: var(--am-root-16);
+  --am-corner-radius-20: var(--am-root-20);
+  --am-corner-radius-24: var(--am-root-24);
+  --am-corner-radius-28: var(--am-root-28);
+  --am-corner-radius-32: var(--am-root-32);
+  --am-corner-radius-36: var(--am-root-36);
+  --am-corner-radius-full: 999px;
+  --am-border-1: var(--am-root-1);
+  --am-border-2: var(--am-root-2);
+  --am-blur-pill: var(--am-root-20);
+  --am-blur-panel: var(--am-root-28);
+  --am-layout-ios-390-width: 390px;
+  --am-layout-ios-390-height: 844px;
+  --am-layout-icon-md: var(--am-root-22);
+  --am-layout-touch-min: var(--am-root-44);
+  --am-layout-control-md: var(--am-root-48);
+  --am-layout-control-lg: var(--am-root-60);
+
+  /* typography */
+  --am-font-family-base: Geist;
+  --am-font-family-metric: Oxanium;
+  --am-font-style-light: 300;
+  --am-font-style-regular: 400;
+  --am-font-style-medium: 500;
+  --am-font-style-semibold: 600;
+  --am-font-size-12: 12px;
+  --am-font-size-13: 13px;
+  --am-font-size-14: 14px;
+  --am-font-size-15: 15px;
+  --am-font-size-16: 16px;
+  --am-font-size-17: 17px;
+  --am-font-size-20: 20px;
+  --am-font-size-28: 28px;
+  --am-font-size-32: 32px;
+  --am-font-size-40: 40px;
+  --am-font-size-44: 44px;
+  --am-font-size-68: 68px;
+  --am-letter-spacing-0: 0px;
+  --am-letter-spacing-minus-200: -2px;
+  --am-letter-spacing-minus-120: -1.2px;
+  --am-letter-spacing-minus-100: -1px;
+  --am-letter-spacing-minus-60: -0.6px;
+  --am-letter-spacing-minus-50: -0.5px;
+  --am-letter-spacing-minus-20: -0.2px;
+  --am-letter-spacing-plus-60: 0.6px;
+  --am-letter-spacing-minus-80: -0.8px;
+  --am-line-height-18: 18px;
+  --am-line-height-20: 20px;
+  --am-line-height-22: 22px;
+  --am-line-height-24: 24px;
+  --am-line-height-28: 28px;
+  --am-line-height-36: 36px;
+  --am-line-height-40: 40px;
+  --am-line-height-48: 48px;
+  --am-line-height-52: 52px;
+  --am-line-height-76: 76px;
+
+  /* semantic */
+  --am-stroke-brand-primary: #5fca958f;
+  --am-stroke-glass-primary: #ffffff14;
+  --am-stroke-glass-strong: #ffffff52;
+  --am-stroke-map-path-glow: var(--am-neutral-100);
+  --am-stroke-map-polygon: var(--am-brand-400);
+  --am-surface-brand-alpha-brand-lg: #3dbe7e29;
+  --am-surface-brand-primary: var(--am-brand-500);
+  --am-surface-effect-error: var(--am-volcano-red-300);
+  --am-surface-effect-infor: var(--am-daybreak-blue-300);
+  --am-surface-effect-success: var(--am-brand-400);
+  --am-surface-effect-warning: var(--am-volcano-400);
+  --am-surface-neutral-alpha-dark-lg: #1d202aa3;
+  --am-surface-neutral-alpha-dark-md: #1d202a66;
+  --am-surface-neutral-alpha-ligth-lg: #ffffff66;
+  --am-surface-neutral-alpha-ligth-sm: #ffffff14;
+  --am-surface-neutral-primary: var(--am-neutral-100);
+  --am-surface-neutral-second: var(--am-neutral-900);
+  --am-surface-state-error: #ff787529;
+  --am-surface-state-warning: #ff7a4529;
+  --am-text-icon-brand-primary: var(--am-brand-500);
+  --am-text-icon-primary-primary: var(--am-neutral-100);
+  --am-text-icon-primary-second: var(--am-neutral-500);
+  --am-text-icon-state-error: var(--am-volcano-red-500);
+  --am-text-icon-state-infor: var(--am-daybreak-blue-500);
+  --am-text-icon-state-success: var(--am-brand-400);
+  --am-text-icon-state-warning: var(--am-volcano-500);
+
+  /* gradient */
+  --am-accent-gradient: linear-gradient(0deg, #86d7af 0%, #3dbe7e 100%);
+  --am-ember-glow: radial-gradient(circle, #3dbe7e8c 0%, #5353531a 100%);
+  --am-gradient-accent: linear-gradient(180deg, #7e7e7e66 0%, #55ffaa66 100%), linear-gradient(#ffffff14, #ffffff14);
+  --am-gradient-text: linear-gradient(90deg, #b9b9b9 0%, #ffffff 39%, #b9b9b9 100%);
+  --am-gradient-border: linear-gradient(91deg, #ffffff54 0%, #fff2664d 22%, #80ffc882 81%, #ffffff1a 100%);
+}
+
+/* text-style, effect */
+.am-heading-h1-light { font: 300 40px/48px Geist; letter-spacing: -1.2px; }
+.am-heading-h1-regular { font: 400 40px/48px Geist; letter-spacing: -1.2px; }
+.am-heading-h1-medium { font: 500 40px/48px Geist; letter-spacing: -1.2px; }
+.am-heading-h1-semibold { font: 600 40px/48px Geist; letter-spacing: -1.2px; }
+.am-heading-h2-light { font: 300 32px/40px Geist; letter-spacing: -0.8px; }
+.am-heading-h2-regular { font: 400 32px/40px Geist; letter-spacing: -0.8px; }
+.am-heading-h2-medium { font: 500 32px/40px Geist; letter-spacing: -0.8px; }
+.am-heading-h2-semibold { font: 600 32px/40px Geist; letter-spacing: -0.8px; }
+.am-heading-h3-light { font: 300 28px/36px Geist; letter-spacing: -0.6px; }
+.am-heading-h3-regular { font: 400 28px/36px Geist; letter-spacing: -0.6px; }
+.am-heading-h3-medium { font: 500 28px/36px Geist; letter-spacing: -0.6px; }
+.am-heading-h3-semibold { font: 600 28px/36px Geist; letter-spacing: -0.6px; }
+.am-heading-h4-light { font: 300 20px/28px Geist; letter-spacing: -0.2px; }
+.am-heading-h4-regular { font: 400 20px/28px Geist; letter-spacing: -0.2px; }
+.am-heading-h4-medium { font: 500 20px/28px Geist; letter-spacing: -0.2px; }
+.am-heading-h4-semibold { font: 600 20px/28px Geist; letter-spacing: -0.2px; }
+.am-heading-h5-light { font: 300 17px/24px Geist; letter-spacing: -0.2px; }
+.am-heading-h5-regular { font: 400 17px/24px Geist; letter-spacing: -0.2px; }
+.am-heading-h5-medium { font: 500 17px/24px Geist; letter-spacing: -0.2px; }
+.am-heading-h5-semibold { font: 600 17px/24px Geist; letter-spacing: -0.2px; }
+.am-body-16-light { font: 300 16px/24px Geist; letter-spacing: 0px; }
+.am-body-16-regular { font: 400 16px/24px Geist; letter-spacing: 0px; }
+.am-body-16-medium { font: 500 16px/24px Geist; letter-spacing: 0px; }
+.am-body-16-semibold { font: 600 16px/24px Geist; letter-spacing: 0px; }
+.am-body-15-light { font: 300 15px/24px Geist; letter-spacing: 0px; }
+.am-body-15-regular { font: 400 15px/24px Geist; letter-spacing: 0px; }
+.am-body-15-medium { font: 500 15px/24px Geist; letter-spacing: 0px; }
+.am-body-15-semibold { font: 600 15px/24px Geist; letter-spacing: 0px; }
+.am-body-14-light { font: 300 14px/22px Geist; letter-spacing: 0px; }
+.am-body-14-regular { font: 400 14px/22px Geist; letter-spacing: 0px; }
+.am-body-14-medium { font: 500 14px/22px Geist; letter-spacing: 0px; }
+.am-body-14-semibold { font: 600 14px/22px Geist; letter-spacing: 0px; }
+.am-body-13-light { font: 300 13px/20px Geist; letter-spacing: 0px; }
+.am-body-13-regular { font: 400 13px/20px Geist; letter-spacing: 0px; }
+.am-body-13-medium { font: 500 13px/20px Geist; letter-spacing: 0px; }
+.am-body-13-semibold { font: 600 13px/20px Geist; letter-spacing: 0px; }
+.am-body-12-light { font: 300 12px/18px Geist; letter-spacing: 0.6px; }
+.am-body-12-regular { font: 400 12px/18px Geist; letter-spacing: 0.6px; }
+.am-body-12-medium { font: 500 12px/18px Geist; letter-spacing: 0.6px; }
+.am-body-12-semibold { font: 600 12px/18px Geist; letter-spacing: 0.6px; }
+.am-metric-68-light { font: 300 68px/76px Oxanium; letter-spacing: -2px; }
+.am-metric-68-regular { font: 400 68px/76px Oxanium; letter-spacing: -2px; }
+.am-metric-68-medium { font: 500 68px/76px Oxanium; letter-spacing: -2px; }
+.am-metric-68-semibold { font: 600 68px/76px Oxanium; letter-spacing: -2px; }
+.am-metric-44-light { font: 300 40px/52px Oxanium; letter-spacing: -1px; }
+.am-metric-44-regular { font: 400 40px/52px Oxanium; letter-spacing: -1px; }
+.am-metric-44-medium { font: 500 40px/52px Oxanium; letter-spacing: -1px; }
+.am-metric-44-semibold { font: 600 40px/52px Oxanium; letter-spacing: -1px; }
+.am-metric-28-light { font: 300 28px/36px Oxanium; letter-spacing: -0.5px; }
+.am-metric-28-regular { font: 400 28px/36px Oxanium; letter-spacing: -0.5px; }
+.am-metric-28-medium { font: 500 28px/36px Oxanium; letter-spacing: -0.5px; }
+.am-metric-28-semibold { font: 600 28px/36px Oxanium; letter-spacing: -0.5px; }
+.am-metric-20-light { font: 300 20px/28px Oxanium; letter-spacing: -0.2px; }
+.am-metric-20-regular { font: 400 20px/28px Oxanium; letter-spacing: -0.2px; }
+.am-metric-20-medium { font: 500 20px/28px Oxanium; letter-spacing: -0.2px; }
+.am-metric-20-semibold { font: 600 20px/28px Oxanium; letter-spacing: -0.2px; }
+.am-effect-glass-primary { box-shadow: inset 0px 1px 0px 0px #ffffff2e; backdrop-filter: blur(22px) saturate(1.5); }
+.am-effect-glass-chip { box-shadow: inset 0px 1px 0px 0px #ffffff2e; backdrop-filter: blur(1.5px) saturate(1.5); }
+.am-effect-dropshadown-icon { box-shadow: 0px 0px 6px 0px #5fca95; }
+.am-effect-intershadown-bottom-sheet { box-shadow: inset 0px 1px 33.3px 0px #ffffff40; }
+.am-effect-backgroundblur-dialog { backdrop-filter: blur(12px); }
